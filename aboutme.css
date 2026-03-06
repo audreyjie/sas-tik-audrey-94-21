@@ -1,0 +1,266 @@
+body{
+    padding: 0px;
+    margin: 0px;
+    background-image: url(aibg.jpg);
+}
+
+ul{
+    list-style-type: none;
+    margin: 0px;
+    padding: 10px;
+    background-color: rgb(65, 130, 165);
+    overflow: visible;
+    height: 50px;
+    width: 100%;
+    top: 120px;
+}
+
+li{
+    float: left;
+    position: relative;
+}
+
+.dropdown{
+    position: relative;
+}
+
+.dropdown-content{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: rgb(0, 59, 91);
+    min-width: 180px;
+    list-style-type: none;
+    padding: 0;
+    position: absolute;
+    z-index: 9999;
+}
+
+.dropdown-content li{
+    float: none;
+    width: 100%;
+}
+
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+
+.dropdown-content li a{
+    display: block;
+    color: rgb(255, 255, 255);
+    background-color: rgb(43, 86, 109);
+    padding: 10px;
+    transition: 0.5s;
+}
+
+.dropdown-content li a:hover{
+    background-color: rgb(36, 73, 92);
+    transition: 0.5s;
+}
+
+li a{
+    display: block;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+    padding: 10px 16px;
+    text-decoration: none;
+    border-right: 2px solid rgb(255, 255, 255);
+    transition: 0.5s;
+}
+
+li a:hover{
+    background-color: rgb(46, 92, 117);
+    color: rgb(105, 164, 196);
+    text-shadow: 2px 3px 5px rgb(27, 54, 69);
+}
+
+div{
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+h2{
+   font-family: "abc";
+   color: rgb(27, 54, 69);
+   text-shadow: 2px 3px 5px rgb(255, 255, 255);
+   text-align: center;
+   transition: 0.5s;
+}
+
+p{
+    font-weight: 1000;
+    color: rgb(35, 58, 71);
+    text-shadow: 2px 3px 5px rgb(80, 107, 128);
+    text-align: justify;
+    width: 600px;
+    padding-right: 50px;
+    float: right;
+    transition: 0.5s;
+}
+
+@font-face{
+    font-family: "abc";
+    src: url("CHALKBOARD.ttf");
+}
+
+li a.active{
+    background-color: rgb(46, 92, 107);
+    color: rgb(189, 211, 226);
+    transition: 0.5s;
+}
+
+.abc{
+    height: 490px;
+    width: 1215px;
+    background-color: rgba(117, 154, 183, 0.477);
+    border-radius: 20px;
+    transition: 0.3s;
+    text-shadow: 5px 5px 5px white;
+    background: rgba(117, 154, 183, 0.477);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,0.3);
+    border:3px solid transparent;
+    background: linear-gradient(rgba(255,255,255,0.2), rgba(255,255,255,0.2)) padding-box,
+    linear-gradient(45deg, rgba(69, 91, 105, 0.745), rgba(76, 150, 173, 0.623), rgba(195, 232, 255, 0.745)) border-box;
+    border-radius:20px;
+}
+
+.abc:hover{
+    box-shadow: 0px 8px 25px rgb(0, 153, 255);
+    transition: 0.5s;
+    transform: translateY(-3px);
+}
+
+.abc h2{
+    font-weight: bold;
+}
+
+.imgabc{
+    margin-top: 20px;
+    height: 340px;
+    width: 380px;
+    margin-left: 150px;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+
+.imgabc3:hover{
+    box-shadow: 0 0 13px 13px rgb(58, 76, 90);
+    height: 250px;
+    width: 1270px;   
+    transition: 0.7s;
+    filter:brightness(110%);
+}
+
+.imgabc3{
+    height: 245px;
+    width: 1265px;
+    transition: 0.7s;
+}
+
+h3{
+    font-weight: 1000;
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 3px 5px rgb(51, 58, 62);
+    text-align: justify;
+    width: 1215px;
+}
+
+h2:hover{
+    color: rgb(60, 110, 125);
+    text-shadow: 2px 3px 5px rgba(255, 255, 255, 0.849);
+    font-size: 30px;
+    transition: 0.5s;
+}
+
+p:hover{
+    color: rgb(27, 76, 116);
+    text-shadow: 2px 3px 5px rgba(255, 255, 255, 0.849);
+    font-size: 20px;
+    transition: 0.5s;
+}
+
+.imgabc:hover{
+    box-shadow: 0 0 13px 13px rgb(33, 68, 95);
+    height: 350px;
+    width: 390px;   
+    transition: 0.5s;
+}
+
+p:hover{
+    font-size: 17px;
+    font-style: italic;
+    transition: 0.5s;
+}
+
+li{
+    position: relative;
+}
+
+.dropdown-content{
+    z-index: 99;
+}
+
+.dropdown-content{
+    margin-top: 0;
+}
+
+.dropdown-content li a{
+    width: 100%;
+    box-sizing: border-box;
+}
+
+footer{
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    color: white;
+    opacity: 0.8;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    animation: fadein 2s;
+}
+
+@keyframes fadein{
+    from{
+        opacity:0;
+        transform:translateY(10px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+h2{
+    position:relative;
+}
+
+h2::after{
+    content:"";
+    display:block;
+    width:230px;
+    height:3px;
+    background:#ffd09a;
+    margin:10px auto;
+    border-radius:5px;
+}
+
+.reveal{
+    opacity:0;
+    transform:translateY(40px);
+    transition:all 1s ease;
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}

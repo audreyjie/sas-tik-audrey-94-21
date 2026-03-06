@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>SAS TIK - Audrey 94 21</title>
+    <link rel="stylesheet" href="home.css">
+    </head>
+    <body>
+        <img src="Header Website SAS TIK.jpg" class="imgabc3">
+           <ul>
+                <li><a href="home.html" class="active">🏠 Home ✧˖°.</a></li>
+                <li><a href="mengenaiai.html" class="ripple-btn">📋 Mengenai AI ⭑.ᐟ</a></li>
+                <li class="dropdown">
+    <a href="#">🤖 Dampak AI ⭒˚.⋆</a>
+    <ul class="dropdown-content">
+        <li><a href="dampakpositif.html">Dampak Positif ➕</a></li>
+        <li><a href="dampaknegatif.html">Dampak Negatif ➖</a></li>
+    </ul>
+</li>
+                <li><a href="daftarpustaka.html">📝 Daftar Pustaka ༄.°</a></li>
+                <li><a href="aboutme.html">✍️ Tentang Penulis ݁⭑˖✧</a></li>
+            </ul>
+            <div class="abc">
+                <h2 style="margin-left: 20px;" class="reveal">⋆.🏠 Home 🏠⋆˚࿔</h2>
+                <p style="margin-left: 20px;" class="reveal">👋 Halo sobat belajar, salam kenal! Pada hari ini, kita akan belajar lebih dalam mengenai AI. AI itu apa sih? ❓</p>
+                <p class="reveal">❗🤖 AI merupakan kependekan dari Artifical Intelligence. AI adalah hasil karya manusia berbasis teknologi, yang dibuat untuk tujuan membantu mempermudah kehidupan manusia. Bagaimana cara AI bisa mempermudah kehidupan manusia? AI memiliki “otak” sendiri 🧠, sehingga bisa berpikir, mengakses, dan mendapatkan banyak informasi dalam sekaligus 📝. AI bukan saja sebuah mesin, tetapi juga hadir sebagai pembantu dalam mempermudah kehidupan manusia. Tetapi, apakah penggunaan AI memiliki dampak? 📖✨</p>
+                
+                <p class="daftarisi" class="reveal">❓ Apa Daftar Isi Website Ini?</p>
+                <p class="reveal">• Pengertian Artificial Intelligence dan Mengenainya 📋</p>
+                <p class="reveal">• Dampak Positif Artificial Intelligence ➕</p>
+                <p class="reveal">• Dampak Negatif Artificial Intelligence ➖</p>
+                <p class="reveal">• Daftar Pustaka / Sumber Referensi yang Diambil 📝</p>
+                <p class="reveal">• Mengenai Penulis ✍️</p>
+            </div>
+            <img src="aibro (1).jpg" class="imgabc2">
+            <footer>
+            <h1>© 2026 Website AI | Dibuat oleh Audrey 94 21</h1>
+            </footer>
+
+            <script>
+            window.addEventListener("scroll", function(){
+            let reveals = document.querySelectorAll(".reveal");
+
+            reveals.forEach(function(reveal){
+            let windowHeight = window.innerHeight;
+            let elementTop = reveal.getBoundingClientRect().top;
+            let elementVisible = 100;
+
+            if(elementTop < windowHeight - elementVisible){
+            reveal.classList.add("active");
+                 }
+             });
+        });
+        </script>
+    </body>
+</html>

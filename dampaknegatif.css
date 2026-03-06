@@ -1,0 +1,240 @@
+body{
+    padding: 0px;
+    margin: 0px;
+    background-image: url(aibg.jpg);
+}
+
+ul{
+    list-style-type: none;
+    margin: 0px;
+    padding: 10px;
+    background-color: rgb(215, 163, 112);
+    overflow: visible;
+    height: 50px;
+    width: 100%;
+    top: 120px;
+}
+
+li{
+    float: left;
+    position: relative;
+}
+
+.dropdown{
+    position: relative;
+}
+
+.dropdown-content{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: rgb(255, 197, 139);
+    min-width: 180px;
+    list-style-type: none;
+    padding: 0;
+    position: absolute;
+    z-index: 9999;
+}
+
+.dropdown-content li{
+    float: none;
+    width: 100%;
+}
+
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+
+.dropdown-content li a{
+    display: block;
+    color: white;
+    background-color: rgb(255, 197, 139);
+    padding: 10px;
+    transition: 0.5s;
+}
+
+.dropdown-content li a:hover{
+    background-color: rgb(197, 137, 78);
+    color: rgb(255, 228, 202);
+    transition: 0.5s;
+}
+
+li a{
+    display: block;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+    padding: 10px 16px;
+    text-decoration: none;
+    border-right: 2px solid rgb(255, 255, 255);
+    transition: 0.5s;
+}
+
+.dropdown-content li a{
+    display: block;
+    color: white;
+    background-color: rgb(253, 168, 83);
+    padding: 10px;
+}
+
+li a:hover{
+    background-color: rgb(183, 139, 92);
+    color: rgb(106, 60, 14);
+    text-shadow: 2px 3px 5px rgb(255, 197, 139);
+}
+
+div{
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+h2{
+   font-family: "abc";
+   color: rgb(0, 65, 83);
+   text-shadow: 2px 3px 5px rgb(0, 147, 188);
+   text-align: center;
+   font-size: 40px;
+   transition: 0.5s;
+}
+
+p{
+    font-weight: 1000;
+    color: rgb(0, 65, 83);
+    text-shadow: 2px 3px 5px rgb(255, 255, 255);
+    text-align: justify;
+    width: 1215px;
+    text-align: center;
+    font-size: larger;
+    transition: 0.5s;
+}
+
+@font-face{
+    font-family: "abc";
+    src: url("CHALKBOARD.ttf");
+}
+
+li a.active{
+    background-color: rgb(165, 97, 29);
+    color: rgb(231, 193, 142);
+}
+
+.abc{
+    height: 520px;
+    width: 1258px;
+    background-color: rgba(255, 197, 139, 0.537);
+    border-radius: 20px;
+    transition: 0.3s;
+    text-shadow: 5px 5px 5px white;
+    background: rgba(255, 197, 139, 0.537);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,0.3);
+    border:3px solid transparent;
+    background: linear-gradient(rgba(255,255,255,0.2), rgba(255,255,255,0.2)) padding-box,
+    linear-gradient(45deg, rgba(255, 119, 0, 0.532), rgba(255, 226, 193, 0.537), rgba(195, 232, 255, 0.523)) border-box;
+    border-radius:20px;
+}
+
+.abc:hover{
+    box-shadow: 0px 8px 25px rgb(0, 153, 255);
+    transition: 0.5s;
+    transform: translateY(-3px);
+}
+
+.abc h2{
+    font-weight: bold;
+}
+
+.imgabc2{
+    height: 400px;
+    width: 1300px;
+    margin: auto;
+    transition: 0.5s;
+}
+
+.imgabc2:hover{
+    box-shadow: 0 0 13px 13px rgb(0, 143, 179);
+    height: 330px;
+    width: 1270px;
+    transition: 0.5s;
+}
+
+h2:hover{
+    color: rgb(86, 57, 28);
+    text-shadow: 2px 3px 5px rgb(255, 196, 130);
+    font-size: 50px;
+    transition: 0.5s;
+}
+
+.imgabc3:hover{
+    box-shadow: 0 0 13px 13px rgb(8, 121, 165);
+    height: 250px;
+    width: 1270px;
+    transition: 0.7s;
+    filter:brightness(110%);
+}
+
+.imgabc3{
+    height: 245px;
+    width: 1265px;
+    transition: 0.7s;
+}
+
+p:hover{
+    font-size: 17px;
+    color: rgb(82, 58, 34);
+    font-style: italic;
+}
+
+footer{
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    color: white;
+    opacity: 0.8;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    animation: fadein 2s;
+}
+
+@keyframes fadein{
+    from{
+        opacity:0;
+        transform:translateY(10px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+h2{
+    position:relative;
+}
+
+h2::after{
+    content:"";
+    display:block;
+    width:230px;
+    height:3px;
+    background:#ffd09a;
+    margin:10px auto;
+    border-radius:5px;
+}
+
+.reveal{
+    opacity:0;
+    transform:translateY(40px);
+    transition:all 1s ease;
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}
